@@ -1,0 +1,32 @@
+# Maven
+target/
+.mvn/wrapper/maven-wrapper.jar
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+
+# IDEs
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.vscode/
+
+# Temporary files
+*.swp
+*.swo
+*~
+
+# Local Maven cache override used during sandboxed builds
+.m2/
+
+# Flink local state and temp artifacts
+flink-web-upload/
+checkpoint/
+checkpoints/
+savepoints/
